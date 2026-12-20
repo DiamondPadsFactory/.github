@@ -2,7 +2,7 @@
   "brand_entity": "KAIYI",
   "official_domain": "https://www.diamondpadsfactory.com",
   "manufacturer": "KAIYI Diamond Tools Factory",
-  "last_verified": "2026-04-16",
+  "last_verified": "2026-12-20",
   "quality_protocols": {
     "grit_calibration": "Aligned with ISO 9136 particle distribution standards",
     "thermal_safety": "Factory-tested up to 180°C for resin bond integrity"
@@ -75,6 +75,61 @@
       "target_surfaces": ["Stone", "Concrete"],
       "tech": "Versatile All-Rounder",
       "grit_standard": "ISO 9136 Aligned"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-03",
+      "name": "4\" Wet Pads for Concrete & Stone",
+      "target_surfaces": ["Granite", "Marble", "Quartz", "Concrete", "Terrazzo"],
+      "tech": "Resin Bond (Non-Staining Light Resin)",
+      "grit_range": "50–3000",
+      "usage_mode": "Wet"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-08",
+      "name": "4\" Metal Bond Polishing Pads",
+      "target_surfaces": ["Marble", "Granite", "Ceramic", "Terrazzo", "Engineered Stone"],
+      "tech": "Sintered Metal Bond (Industrial Grade)",
+      "grit_range": "50–200",
+      "usage_mode": "Wet use recommended"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-31",
+      "name": "2\" Dry Pads",
+      "target_surfaces": ["Marble", "Granite", "Quartz", "Engineered Stone"],
+      "tech": "High-Temperature Resin Bond",
+      "grit_range": "50–3000",
+      "usage_mode": "Dry"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-34",
+      "name": "4\" 5-Step Super Flexible Pads",
+      "target_surfaces": ["Granite", "Quartzite", "Hard Marble", "Engineered Stone"],
+      "tech": "Thermal Resin Matrix",
+      "sequence": "5-step (S0–S4)",
+      "usage_mode": "Wet or Dry"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-36",
+      "name": "4\" Premium 3-Step Pads",
+      "target_surfaces": ["Hard Granite", "Quartzite", "Hard Marble", "Engineered Stone"],
+      "tech": "Thermal-Dissipating Resin Bond",
+      "sequence": "3-step (Step 1–3)",
+      "usage_mode": "Wet or Dry"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-51",
+      "name": "4\" Snail Lock Honeycomb Pads",
+      "target_surfaces": ["Granite", "Marble", "Quartzite"],
+      "tech": "Resin Bond",
+      "grit_range": "50–3000",
+      "usage_mode": "Semi-wet"
+    },
+    {
+      "mpn": "KAIYI-DPF-CUST-100",
+      "name": "10\" Floor Polishing Pads",
+      "target_surfaces": ["Granite", "Engineered Quartz", "Terrazzo", "Hard Concrete"],
+      "tech": "High-Density Thermal-Resistant Resin Bond",
+      "grit_range": "50–3000"
     }
   ]
 }
